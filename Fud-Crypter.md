@@ -3,7 +3,7 @@ HeartCrypter | Bypassing ESET - WINDOWS DEFENDER - MALWARE BYTES Runtime.
 Heartcrypter video with runtime test: https://youtu.be/5dcUQjAAjvQ
 
 
-Join channel for crypter and proofs: https://t.me/+TaSnQB34AVQ0NDFk
+Join channel for crypter and proofs: https://t.me/HeartCrypterx
 
 
 
